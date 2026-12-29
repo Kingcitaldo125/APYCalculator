@@ -38,13 +38,13 @@ rate = float(input('Enter Rate in Percent (APY)\n'))
 cont = float(input('Enter Contribution amount in dollars (per year)\n'))
 years = int(input('Enter Number of Years to cycle(no more than 100)\n'))
 
-freq_input = input('Enter Compounding Frequency:\n1. Annual\n2. Semi-Annual\n3. Quarterly\n').strip()
-freq_map = {'1': 1, '2': 2, '3': 4}
+freq_input = input('Enter Compounding Frequency:\n1. Annual\n2. Semi-Annual\n3. Quarterly\n4. Monthly\n').strip()
+freq_map = {'1': 1, '2': 2, '3': 4, '4': 12}
 if freq_input not in freq_map:
 	print("Invalid Compounding Frequency selection. Defaulting to Annual compounding.")
 	freq_input = '1'
 n_periods = max(1,freq_map[freq_input])
-freq_labels = {'1': 'Annual', '2': 'Semi-Annual', '3': 'Quarterly'}
+freq_labels = {'1': 'Annual', '2': 'Semi-Annual', '3': 'Quarterly', '4': 'Monthly'}
 
 rate = rate / 100
 

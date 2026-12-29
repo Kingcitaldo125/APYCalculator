@@ -42,7 +42,7 @@ Q: How is this unique?
 A: None of the other calculators that I have seen, thus far, factor in individual contributions over a period of time. This one will.
 
 Q: What is the compounding frequency?
-A: Currently, it's annual. There is, at the time of writing, an issue for adding variable compounding.
+A: Choose annual (1), semi-annual (2), quarterly (3), or monthly (4). Monthly compounding applies interest 12 times a year. Contributions are still added once at the start of each year.
 
 Q: Why don't you just use the compounding interest formula directly?
 A: For two reasons: 1. Doing this by-hand is fun and 2. It's helpful to see how money grows over time, and by how much. I call this a 'running total'.
